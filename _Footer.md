@@ -1,1 +1,1 @@
-[Cookbook for MetaX](Docs/MetaX_Cookbook.md)
+# [Cookbook for MetaX](https://github.com/byemaxx/MetaX/blob/main/Docs/MetaX_Cookbook.md)
